@@ -1,0 +1,87 @@
+/* The game's cream dotted paper and ink, from Penwheel/Style/Theme.swift. */
+:root {
+  --paper: #fff9ec;
+  --paper-dot: #e9dfc7;
+  --ink: #2b2a33;
+  --ink-soft: #6b6659;
+  --sticker: #ffc93c;
+  --display: "Chalkboard SE", "Chalkboard", "Comic Neue", "Comic Sans MS", system-ui, sans-serif;
+  --body: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  background-image: radial-gradient(var(--paper-dot) 1.2px, transparent 1.3px);
+  background-size: 20px 20px;
+  color: var(--ink);
+  font: 17px/1.55 var(--body);
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+h1, h2, dt {
+  font-family: var(--display);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.lede {
+  font-size: 1.15rem;
+}
+
+.date, .back {
+  color: var(--ink-soft);
+  margin: 0 0 1.5rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li + li {
+  margin-top: 0.75rem;
+}
+
+dl {
+  margin: 0;
+}
+
+dt {
+  font-size: 1.1rem;
+  margin-top: 1.25rem;
+}
+
+dd {
+  margin: 0.25rem 0 0;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--sticker);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--sticker);
+  outline-offset: 2px;
+}
+
+.contact {
+  font-weight: 600;
+}
